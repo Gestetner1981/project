@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DistanceMeter</string>
+    <string name="measure">Measure</string>
+    <string name="camera_height_label">Camera height (m):</string>
+</resources>
